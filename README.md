@@ -1,11 +1,14 @@
 # Longtail Paper Trader
 
-A Solana long-tail token screener + paper-trading simulator, built for the
-**Long Tail hackathon** (CoinGecko API × Superteam, 1–15 Dec 2026, Trading track).
+**Check before you ape: due diligence + paper practice for Solana's long tail, powered by CoinGecko onchain data.**
 
-**Paper only.** No real trading, no wallet funds touched, no financial advice.
-Profit counts only when a paper position is closed, and every stat shows its
-sample size — this app never markets a winrate or promises returns.
+Most long-tail tokens are gone before you finish reading the chart. Longtail Paper Trader is built for the moment before you risk real SOL: check a new token's real risk, then practise the trade with paper money and see the honest result.
+
+1. **Find** a fresh or trending Solana pool in the discovery feed.
+2. **Check** the risk panel before anything else: mint and freeze authority, top-10 holder share, developer holding, GT score, liquidity and pool age.
+3. **Practise** the trade with a virtual 10 SOL bank — buys and sells at live CoinGecko prices, with an entry-liquidity guard and a 20% haircut on stale closes.
+
+**Paper only.** No real trading, no wallet funds touched, no financial advice. Profit counts only when a paper position is closed, and every stat shows its sample size — this app never markets a winrate or promises returns.
 
 ## Status
 
