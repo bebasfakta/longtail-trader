@@ -35,7 +35,7 @@ sample size — this app never markets a winrate or promises returns.
 
 ```bash
 git clone https://github.com/bebasfakta/longtail-trader
-cd app
+cd longtail-trader
 npm install
 cp .env.example .env.local
 npm run dev
